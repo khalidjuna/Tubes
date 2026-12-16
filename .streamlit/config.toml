@@ -1,0 +1,9 @@
+[global]
+developmentMode = false
+
+[theme]
+base = "light"
+primaryColor = "#08796f"
+backgroundColor = "#f7f9fc"
+secondaryBackgroundColor = "#edf2f6"
+textColor = "#143446"
